@@ -3,8 +3,7 @@
 * Illumina has limited storage space and cannot store all the runs
 * The info about the samples, runs, libraries are separated and it is hard to get the details of historical runs to rerun the sequencing
 * The indexed used by Illumina and Ceto pipeline are reversed. Generating Sample files cost time and confuse people
-* Building a integrated DBMS for bioinformatics is the trend and right choice for the future research
-* .etc
+* Building a integrated DBMS for bioinformatics is the trend and right choice for the future research .etc
 ## Current functions
 * Front end - User and group management (add user - control admin or not, limit access to the database)
 * Front end - login and logout 
